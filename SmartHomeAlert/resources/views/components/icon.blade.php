@@ -1,0 +1,2 @@
+@props(['n'])
+<svg class="i" aria-hidden="true"><use href="#i-{{ $n }}"/></svg>
