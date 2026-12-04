@@ -57,7 +57,7 @@ Pemilik rumah tidak selalu dapat memantau kondisi rumah secara langsung ketika s
 ## 📂 Cara Menjalankan Proyek
 Butuh **PHP 8.4.1 atau lebih baru** (mengikuti `composer.lock`) dengan ekstensi `pdo_pgsql`, serta Composer.
 
-1. `git clone https://github.com/Rielzhy/SmartHomeAlert` lalu `cd SmartHomeAlert`
+1. `git clone https://github.com/Rielzhy/SmartHomeAlertv2` lalu `cd SmartHomeAlertv2`
 2. `composer install`
 3. `cp .env.example .env` lalu `php artisan key:generate`
 4. Di [supabase.com](https://supabase.com) buat project, klik **Connect**, pilih **Session pooler**, salin host dan user ke `.env`, isi `DB_PASSWORD` (password database).
